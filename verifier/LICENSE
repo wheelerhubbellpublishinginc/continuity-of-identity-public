@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Scope note: This MIT license applies only to the contents of guard/ (the
+Standing Mark Guard client packages). The Continuity of Identity conformance
+engine and reference stack outside guard/ remain under the dual AGPL-3.0 /
+self-serve commercial model in the repository root LICENSE.

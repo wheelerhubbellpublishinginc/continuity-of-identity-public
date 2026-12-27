@@ -1,10 +1,10 @@
 {
   "rule": "Everything philosophy is public. Everything machinery is private. One gestalt system; the public repository is a view of it, never a second system.",
   "canonical_repository": "https://github.com/wheelerhubbellpublishinginc/continuity-of-identity",
-  "canonical_commit": "2fd38244c8eb208cef4327bde8bd74f69b113bc5",
-  "gestalt_sha256": "938229a8ed2c3cc734f1885e93dc7d576b6f3275fcf65be189cd225f5104860e",
-  "interior_root_sha256": "053032df7919a20ed40f87452ca7750f96fe8ef78c51503da77793076a30d6c2",
-  "interior_file_count": 109,
+  "canonical_commit": "480df4834f52245563e7f416add49ee49b33ca0a",
+  "gestalt_sha256": "7757ed919e0538b9df321d52e9656cde22d828c6ec45f110bb339d1e039e14d0",
+  "interior_root_sha256": "c8ba769e9f3bd89119e1202c3cb3be04030293669445267172df96f6e01f6368",
+  "interior_file_count": 877,
   "public_files": [
     {
       "path": "README.md",
@@ -35,8 +35,8 @@
       "path": "verifier/LICENSE",
       "source": "guard/LICENSE",
       "class": "public_verifier",
-      "bytes": 1089,
-      "sha256": "6c35cea95c70b4ba986589ed28214ed516adb0baf578f66d8eb9bbc27fd7fc56"
+      "bytes": 1375,
+      "sha256": "b875e679279181d2ad2cdde2869efa27f3c998c49dc8026e5a48d498c77d5ab5"
     },
     {
       "path": "verifier/python/LICENSE",
@@ -88,5 +88,5 @@
       "sha256": "e34d2505919a454d9fc4682478f357f4e9faec1839409afe0709268819ea0845"
     }
   ],
-  "public_root_sha256": "4d4dfedbea203d6998a66ed74cc1632dd2dfda49746fc50c297031dae2c00b05"
+  "public_root_sha256": "d385a8333532ee7bb23a287b2b5431d56d62c67121354e538e0e3ea5274b6d64"
 }
