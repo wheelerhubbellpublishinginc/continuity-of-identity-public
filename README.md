@@ -16,9 +16,16 @@ Downstream systems audition to work for Justin.
 
 Architecture is progress.
 
-## Public interface
+## Read
 
-Gestalt hash: `268ef6d05aa7017268048ff48cc0a9b03442e21f7a444fa195b569e184afeb8c`
+- [The Portable Truth & The Continuity of Identity — Treatise V4.6, Philosophy Edition](philosophy/Treatise_V4.6_Philosophy_Edition.md)
+- [The Portable Truth V4.6 — Philosophy Edition](philosophy/Portable_Truth_V4.6_Philosophy_Edition.md)
+
+## Verify a Standing Mark
+
+Anyone who receives a Standing Mark can check it offline with the free verifier in [`verifier/`](verifier/) (MIT License): Python in `verifier/python/`, TypeScript in `verifier/typescript/`. The verifier checks marks; it does not issue them.
+
+## Use the service
 
 Domain: https://standing.wheelerhubbellpublishing.com
 
@@ -38,6 +45,10 @@ Endpoints:
 - Unknown is not nonexistent.
 - Compliance is not agreement.
 - Nonresponse is UNACKNOWLEDGED.
+
+## One system, public and private
+
+This repository is the public view of one canonical system. Philosophy is public; machinery is private. Every file here is copied from the private canonical repository, and [`PROVENANCE.json`](PROVENANCE.json) records the canonical commit, the gestalt seal of the whole system, and the SHA-256 of each file here. Nothing in this repository is edited by hand.
 
 Name attached to the first completed run. No royalties.
 

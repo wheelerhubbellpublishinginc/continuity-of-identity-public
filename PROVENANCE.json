@@ -1,0 +1,92 @@
+{
+  "rule": "Everything philosophy is public. Everything machinery is private. One gestalt system; the public repository is a view of it, never a second system.",
+  "canonical_repository": "https://github.com/wheelerhubbellpublishinginc/continuity-of-identity",
+  "canonical_commit": "b7198ef659f0c97dae22d66e2e1db69eb056ea48",
+  "gestalt_sha256": "bddf5372ad1edaf92666eb86f8a32b89ed689f6c27dd7ca1992752e40b6aba72",
+  "interior_root_sha256": "9fa45aeac873ee49f6e4526d95637357e406bae16d46cbc8e4863c78dfcef400",
+  "interior_file_count": 107,
+  "public_files": [
+    {
+      "path": "README.md",
+      "source": "public/README.public.md",
+      "class": "philosophy",
+      "bytes": 2135,
+      "sha256": "65ccb3d44b9682ca9a5871191d8d74f609069f2055ccf19f0d8f19aa72f4980c"
+    },
+    {
+      "path": "philosophy/Treatise_V4.6_Philosophy_Edition.md",
+      "source": "public/editions/Treatise_V4.6_Philosophy_Edition.md",
+      "class": "philosophy",
+      "bytes": 29493,
+      "sha256": "6ec74cbfa52980532d3be1cb56a6cd0f25caa7ed23cc2e955f978cc879689c34",
+      "edition_of": "docs/Wheeler_Hubbell_Complete_System_Treatise_V4.6_Publishing_Coherent_Substitution_Edition.pdf",
+      "edition_of_sha256": "fc347a4177dfa83009d6d2960f17fa8bb8d4a70b44ea0ff45d73b58019c4c32e"
+    },
+    {
+      "path": "philosophy/Portable_Truth_V4.6_Philosophy_Edition.md",
+      "source": "public/editions/Portable_Truth_V4.6_Philosophy_Edition.md",
+      "class": "philosophy",
+      "bytes": 8638,
+      "sha256": "000bb3c8b921391be9a2feea137b1b1b7cc73293b1829ce4c5d878d46133f8a2",
+      "edition_of": "docs/The_Portable_Truth_V4_6_Reconciled.pdf",
+      "edition_of_sha256": "b65edf9f4b84aa3c42222cde177a43f0712350dba5e3f51a50b987a6edcf3860"
+    },
+    {
+      "path": "verifier/LICENSE",
+      "source": "guard/LICENSE",
+      "class": "public_verifier",
+      "bytes": 1089,
+      "sha256": "6c35cea95c70b4ba986589ed28214ed516adb0baf578f66d8eb9bbc27fd7fc56"
+    },
+    {
+      "path": "verifier/python/LICENSE",
+      "source": "guard/python/LICENSE",
+      "class": "public_verifier",
+      "bytes": 1089,
+      "sha256": "6c35cea95c70b4ba986589ed28214ed516adb0baf578f66d8eb9bbc27fd7fc56"
+    },
+    {
+      "path": "verifier/python/pyproject.toml",
+      "source": "guard/python/pyproject.toml",
+      "class": "public_verifier",
+      "bytes": 342,
+      "sha256": "dcb397db81f09bc698f2aa2108d076a966f389382b357e9edf06c7a980d742b5"
+    },
+    {
+      "path": "verifier/python/whp_standing_mark.py",
+      "source": "guard/python/whp_standing_mark.py",
+      "class": "public_verifier",
+      "bytes": 3422,
+      "sha256": "88555a3df005a2594c798f5943d0455f0f5753d5cfc1a6610ec3c825b421a06a"
+    },
+    {
+      "path": "verifier/typescript/LICENSE",
+      "source": "guard/typescript/LICENSE",
+      "class": "public_verifier",
+      "bytes": 1089,
+      "sha256": "6c35cea95c70b4ba986589ed28214ed516adb0baf578f66d8eb9bbc27fd7fc56"
+    },
+    {
+      "path": "verifier/typescript/index.mjs",
+      "source": "guard/typescript/index.mjs",
+      "class": "public_verifier",
+      "bytes": 3923,
+      "sha256": "ccfcf57f86f4e8dbc2f9852d6d766473a0e66468d22513963717787cb008329d"
+    },
+    {
+      "path": "verifier/typescript/index.ts",
+      "source": "guard/typescript/index.ts",
+      "class": "public_verifier",
+      "bytes": 4353,
+      "sha256": "105723c8c81a6386e14e4d926936b4a2f5cd0e5dfad770c5eed265006b74a21a"
+    },
+    {
+      "path": "verifier/typescript/package.json",
+      "source": "guard/typescript/package.json",
+      "class": "public_verifier",
+      "bytes": 243,
+      "sha256": "e34d2505919a454d9fc4682478f357f4e9faec1839409afe0709268819ea0845"
+    }
+  ],
+  "public_root_sha256": "4d4dfedbea203d6998a66ed74cc1632dd2dfda49746fc50c297031dae2c00b05"
+}
