@@ -1,10 +1,10 @@
 {
   "rule": "Everything philosophy is public. Everything machinery is private. One gestalt system; the public repository is a view of it, never a second system.",
   "canonical_repository": "https://github.com/wheelerhubbellpublishinginc/continuity-of-identity",
-  "canonical_commit": "75ba12cc57744db1182347b72019660fbc324c29",
-  "gestalt_sha256": "9d2b576e275d174a388a9b552a5fad79d9d6e2a7b0c7c2f93627e46792e125cc",
-  "interior_root_sha256": "7222de8e5bb9c68d5b1c004a6cf543711c97d0b2d3ae00d5ec5ca4875e239079",
-  "interior_file_count": 879,
+  "canonical_commit": "7596a8bc43e057f0cb38bee16935c26598bf5b52",
+  "gestalt_sha256": "d60053d207a8843c6470ef467c967345f0ec944ad88a822f3bef7bc4f2795946",
+  "interior_root_sha256": "640e5e42e9d1ae0658cc0fcec8f0971dfd96be190b1c07e5d28341d174cc7405",
+  "interior_file_count": 894,
   "public_files": [
     {
       "path": "README.md",
